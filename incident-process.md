@@ -105,7 +105,7 @@ With this information in hand, the Administrator will determine a consequence. C
 6. Permanent suspension
    * A member is permanently banned from RLS.
 
-The Admins (not including @rands) will conduct a private vote based on the incident for any suspension. Majority wins. In the event of a tie due to abstention, @rands will cast the deciding vote.
+The Admins (not including @rands) will conduct a private vote based on the incident for any suspension. Majority wins. In the event of a tie due to abstention, @rands will cast the deciding vote. Blatant spammers/scammers do not require a vote.
 
 With the defined incident and consequence in hand, the Administrator will present the following to the accused member:
 
